@@ -1,0 +1,6 @@
+﻿Prompt_ID,Business_Scenario,Target_Audience,Input_Context,Desired_Output,Tone,Constraints,Prompt_Draft,Output_Quality_1_to_5,Revision_Notes,Final_Prompt
+PR001,Customer service refund FAQ,New customers,Fictional store returns within 7 days,5 concise FAQ answers,Helpful,No invented policy,,,,
+PR002,Product description,College students,Reusable stainless bottle 750 ml,100-word product description,Friendly,Avoid unsupported claims,,,,
+PR003,Follow-up email,Demo leads,Fictional SaaS trial and demo offered,Short email with CTA,Professional,No pressure tactics,,,,
+PR004,Campaign ideas,Small retailers,Back-to-school supplies campaign,3 campaign concepts,Energetic,Include ethical messaging,,,,
+PR005,Meeting summary,Operations team,Simulated weekly meeting notes,Action items and owners,Clear,Use only supplied facts,,,,
